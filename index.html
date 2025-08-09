@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        .CONTAINER{
+            background-color: aliceblue;
+            border-radius: 10px;
+            border: 2px solid black;
+            height: 20PX;
+            width: 100%;
+
+        }
+          .PROGRESS {
+  background-color: blue;
+  color: aliceblue;
+  height: 100%;
+  overflow: hidden;
+  text-align: center;
+  width: 0%; /* Start small */
+  transition: width 1s ease-in-out; /* Smooth transition */
+}
+.CONTAINER:hover .PROGRESS {
+  width: 70%; /* Expand to 70% on hover */
+}
+
+    </STYLE>
+</head>
+<body>
+    <DIV class="CONTAINER">
+        <DIV CLASS = "PROGRESS">
+            70%
+        </DIV>
+    </DIV>
+</body>
+</html>
